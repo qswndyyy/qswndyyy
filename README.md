@@ -1,8 +1,8 @@
-## Hi there 👋
+## Hi, I'm Wendy 👋
 
-୨ৎ Técnica en Computación 
-Soy una estudiante de ingenieria informatica en la UBA, me interesa la programacion tanto de apps web 
-como de los videojuegos, me gusta mucho aprender cosas nuevas e ir a eventos tech. 
+୨ৎ Computer Technique 
+I am a computer engineering student at the UBA, I am interested in programming web apps 
+like video games, I really like learning new things and going to tech events. 
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/www.linkedin.com/in/wendy-quispe-54aaa5370) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:quispesoriawendy@gmail.com) 
