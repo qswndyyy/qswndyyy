@@ -1,6 +1,7 @@
 ## Hi, I'm Wendy 👋
 
 ୨ৎ Computer Technique 
+
 I am a computer engineering student at the UBA, I am interested in programming web apps 
 like video games, I really like learning new things and going to tech events. 
 
